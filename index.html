@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="doc_title">AlfGAmeX Studio | Official Independent Game Studio</title>
-  <meta name="description" content="AlfGAmeX Studio official website. Google Play games and apps developed by solo indie dev Alfa: updated Memory Brain Training and TestMaker.TXT.">
+  <meta name="theme-color" content="#000000">
+  <title data-i18n="doc_title">AlfGAmeX Studio | Independent Game &amp; Software Studio</title>
+  <meta name="description" content="AlfGAmeX Studio — independent mobile game and software studio founded by Alfa. Official portfolio featuring Memory: Brain Training Game and TestMaker.TXT on Google Play.">
   <meta name="keywords" content="AlfGAmeX, AlfGameX Studio, alfgamex.uz, Alfa, game developer, indie game studio, Memory Brain Training, TestMaker.TXT, Android Games">
   <meta name="author" content="Alfa - AlfGAmeX Studio">
   <link rel="canonical" href="https://alfgamex.uz/">
@@ -12,12 +13,12 @@
   <!-- Open Graph / Meta -->
   <meta property="og:url" content="https://alfgamex.uz/">
   <meta property="og:site_name" content="AlfGAmeX Studio">
-  <meta property="og:title" content="AlfGAmeX Studio - Official Indie Game Studio">
-  <meta property="og:description" content="Official portfolio of games and mobile apps developed by solo indie developer Alfa.">
-  <meta property="og:image" content="https://alfgamex.uz/assets/images/alfgamex-emblem.png">
+  <meta property="og:title" content="AlfGAmeX Studio — Independent Game &amp; Software Studio">
+  <meta property="og:description" content="Precision mobile games and practical utility applications developed by AlfGAmeX Studio.">
+  <meta property="og:image" content="https://alfgamex.uz/assets/images/alfgamex-logo-full.png">
   <meta property="og:type" content="website">
 
-  <!-- Favicon (Browser Tab & Google Search Official Emblem) -->
+  <!-- Favicon & Touch Icon -->
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="apple-touch-icon" href="assets/images/favicon.png">
 
@@ -30,6 +31,7 @@
     "alternateName": ["AlfGAmeX", "AlfGameX", "alfgamex.uz"],
     "url": "https://alfgamex.uz/",
     "logo": "https://alfgamex.uz/assets/images/alfgamex-emblem.png",
+    "foundingDate": "2025-02-17",
     "founder": {
       "@type": "Person",
       "name": "Alfa"
@@ -40,10 +42,10 @@
   }
   </script>
 
-  <!-- Google Fonts: Orbitron & Outfit & Plus Jakarta Sans -->
+  <!-- Google Fonts: Inter & Space Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Font Awesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -53,636 +55,568 @@
 </head>
 <body>
 
-  <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
-  <div class="top-announcement">
-    <div class="container announcement-content">
-      <div class="est-badge">
-        <i class="fa-solid fa-calendar-check"></i>
-        <span data-i18n="top_est">Studio founded: <strong>February 17, 2025</strong></span>
-      </div>
-      <div class="studio-status">
-        <span class="pulse-dot"></span>
-        <span data-i18n="top_status">Solo Indie Game Studio &bull; Developer Alfa</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== MAIN GLASS NAVBAR ==================== -->
+  <!-- ==================== HEADER / NAVBAR ==================== -->
   <header class="navbar-wrapper">
     <div class="container">
-      <nav class="navbar">
-        <!-- LOGO: Official Emblem + Alf (violet) + GAme (white) + X (violet) -->
+      <nav class="navbar" aria-label="Primary Navigation">
+        <!-- Brand Mark & Wordmark -->
         <a href="#home" class="brand-logo" aria-label="AlfGAmeX Studio Home">
           <div class="logo-emblem-wrap">
             <img src="assets/images/alfgamex-emblem.png" alt="AlfGAmeX Emblem" class="logo-emblem-img">
           </div>
-          <div class="logo-text">
-            <span class="part-alf">Alf</span><span class="part-game">GAme</span><span class="part-x">X</span>
-            <span class="logo-badge">STUDIO</span>
+          <div class="logo-text-group">
+            <span class="logo-wordmark">alfgamex</span>
+            <span class="logo-divider" aria-hidden="true"></span>
+            <span class="logo-sub" data-i18n="nav_studio_tag">STUDIO</span>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
         <ul class="nav-links" id="navLinks">
-          <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
-          <li><a href="#about" class="nav-link"><i class="fa-solid fa-user-astronaut"></i> <span data-i18n="nav_about">About Us</span></a></li>
-          <li><a href="#projects" class="nav-link"><i class="fa-solid fa-gamepad"></i> <span data-i18n="nav_projects">Games & Apps</span></a></li>
-          <li><a href="#features" class="nav-link"><i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="nav_features">Principles</span></a></li>
-          <li><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+          <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Products</a></li>
+          <li><a href="#features" class="nav-link" data-i18n="nav_features">Principles</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
         </ul>
 
-        <!-- Right Controls: Language Selector (EN | UZ), Theme Toggle & Mobile Menu -->
+        <!-- Right Controls: Language Selector, Theme Toggle & Mobile Menu -->
         <div class="nav-actions">
-          <!-- Language Switcher: EN / UZ -->
           <div class="lang-switch" id="langSwitch" role="group" aria-label="Language selector">
-            <button class="lang-btn active" data-lang="en" aria-label="English">EN</button>
-            <button class="lang-btn" data-lang="uz" aria-label="O'zbekcha">UZ</button>
+            <button type="button" class="lang-btn active" data-lang="en" aria-label="English">EN</button>
+            <button type="button" class="lang-btn" data-lang="uz" aria-label="O'zbekcha">UZ</button>
           </div>
 
-          <!-- Theme Switcher Button -->
-          <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Theme" title="Toggle Dark/Light Mode">
-            <div class="theme-icon-container">
+          <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Theme" title="Toggle Dark/Light Mode">
+            <span class="theme-icon-container" aria-hidden="true">
               <i class="fa-solid fa-moon icon-moon"></i>
               <i class="fa-solid fa-sun icon-sun"></i>
-            </div>
+            </span>
             <span class="theme-text" id="themeLabel" data-i18n="theme_dark">Dark</span>
           </button>
 
-          <!-- Google Play Direct Button (hidden on tiny screens, shown on desktop) -->
-          <a href="#projects" class="btn-nav-action">
-            <i class="fa-brands fa-google-play"></i>
-            <span>Google Play</span>
-          </a>
-
-          <!-- Mobile Hamburger Toggle -->
-          <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
-            <i class="fa-solid fa-bars-staggered"></i>
+          <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
           </button>
         </div>
       </nav>
     </div>
   </header>
 
-  <!-- ==================== HERO SECTION ==================== -->
-  <section class="hero-section" id="home">
-    <div class="ambient-glow glow-violet"></div>
-    <div class="ambient-glow glow-cyan"></div>
-    <div class="ambient-glow glow-blue"></div>
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow" data-i18n="hero_eyebrow">ALFGAMEX STUDIO &middot; EST. FEBRUARY 17, 2025</p>
 
-    <div class="container hero-container">
-      <div class="hero-content">
-        <!-- Date Badge -->
-        <div class="hero-badge">
-          <i class="fa-solid fa-shield-halved"></i>
-          <span data-i18n="hero_badge">AlfGAmeX Studio &bull; Founded: Feb 17, 2025</span>
-        </div>
+          <h1 class="hero-title" data-i18n="hero_title">
+            Precision Mobile Games &amp; Essential Utilities.
+          </h1>
 
-        <!-- Big Main Studio Title: Alf (violet) GAme (white) X (violet) -->
-        <h1 class="hero-title">
-          <span class="brand-huge">
-            <span class="huge-alf">Alf</span><span class="huge-game">GAme</span><span class="huge-x">X</span>
-          </span>
-          <span class="hero-subtitle-tag" data-i18n="hero_subtitle">GAME STUDIO</span>
-        </h1>
-
-        <p class="hero-lead" data-i18n="hero_lead">
-          The realm of intellectual mobile games and useful daily applications created by solo indie game developer <strong>Alfa</strong>. Every project is crafted with high quality, modern logic, and brain-sharpening entertainment.
-        </p>
-
-        <!-- Two Main Hero Action Buttons -->
-        <div class="hero-buttons">
-          <a href="#about" class="btn btn-outline-serious">
-            <i class="fa-solid fa-user-ninja"></i>
-            <span data-i18n="hero_btn_about">About Us</span>
-          </a>
-
-          <a href="#projects" class="btn btn-primary-neon">
-            <i class="fa-solid fa-cubes"></i>
-            <span data-i18n="hero_btn_projects">Our Games & Apps</span>
-          </a>
-        </div>
-
-        <!-- Studio Quick Highlights -->
-        <div class="hero-stats">
-          <div class="stat-card">
-            <div class="stat-number">2+</div>
-            <div class="stat-label" data-i18n="hero_stat1_label">Published Play Store Projects</div>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-card">
-            <div class="stat-number">100%</div>
-            <div class="stat-label" data-i18n="hero_stat2_label">Solo Indie Development</div>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-card">
-            <div class="stat-number">2025</div>
-            <div class="stat-label" data-i18n="hero_stat3_label">Founded on February 17</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Hero Visual Showcase: Official Studio Emblem Centerpiece -->
-      <div class="hero-showcase">
-        <div class="emblem-card-glow">
-          <div class="emblem-halo"></div>
-          <div class="emblem-frame">
-            <img src="assets/images/alfgamex-emblem.png" alt="AlfGAmeX Official Emblem" class="hero-emblem-img">
-          </div>
-          <div class="emblem-card-footer">
-            <div class="emblem-title-group">
-              <span class="emblem-tag" data-i18n="emblem_tag"><i class="fa-solid fa-certificate"></i> Official Emblem</span>
-              <h3 class="emblem-studio-name">AlfGAmeX Studio</h3>
-              <p class="emblem-developer" data-i18n="emblem_dev">Developer Alfa &bull; Est. 17.02.2025</p>
-            </div>
-            <div class="emblem-pulse-indicator">
-              <span class="dot-online"></span> <span data-i18n="emblem_status">Active</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Floating mini indicators -->
-        <div class="floating-badge badge-top-left">
-          <i class="fa-solid fa-brain text-violet"></i>
-          <span data-i18n="badge_float1">Memory Game v2</span>
-        </div>
-        <div class="floating-badge badge-bottom-right">
-          <i class="fa-solid fa-file-code text-cyan"></i>
-          <span data-i18n="badge_float2">TestMaker.TXT Pro</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== ABOUT US SECTION ==================== -->
-  <section class="section about-section" id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="about_tag"><i class="fa-solid fa-id-card"></i> Solo Game Developer</span>
-        <h2 class="section-title" data-i18n="about_title">About Us & Developer Alfa</h2>
-        <div class="title-underline"></div>
-        <p class="section-subtitle" data-i18n="about_subtitle">
-          AlfGAmeX Studio is the creative platform of a solo developer who turned passion into published Google Play products.
-        </p>
-      </div>
-
-      <div class="about-grid">
-        <!-- Developer Profile Card -->
-        <div class="about-profile-card">
-          <div class="profile-avatar-wrap">
-            <img src="assets/images/alfgamex-emblem.png" alt="Developer Alfa" class="profile-avatar-img">
-            <div class="status-online" title="Coding in progress"></div>
-          </div>
-
-          <h3 class="profile-name">Alfa</h3>
-          <p class="profile-role" data-i18n="profile_role">Solo Indie Game & Android Developer</p>
-          <div class="profile-badges">
-            <span class="badge-pill"><i class="fa-solid fa-gamepad"></i> <span data-i18n="badge_game_dev">Game Dev</span></span>
-            <span class="badge-pill"><i class="fa-brands fa-android"></i> <span data-i18n="badge_android">Android Native</span></span>
-            <span class="badge-pill"><i class="fa-solid fa-compass-drafting"></i> <span data-i18n="badge_uiux">UI/UX Design</span></span>
-          </div>
-
-          <div class="profile-details-list">
-            <div class="detail-row">
-              <span class="detail-label"><i class="fa-solid fa-calendar-day"></i> <span data-i18n="detail_founded_label">Founded:</span></span>
-              <span class="detail-value" data-i18n="detail_founded_val">February 17, 2025</span>
-            </div>
-            <div class="detail-row">
-              <span class="detail-label"><i class="fa-solid fa-code-branch"></i> <span data-i18n="detail_format_label">Work Format:</span></span>
-              <span class="detail-value" data-i18n="detail_format_val">Solo Developer</span>
-            </div>
-            <div class="detail-row">
-              <span class="detail-label"><i class="fa-solid fa-bullseye"></i> <span data-i18n="detail_focus_label">Primary Focus:</span></span>
-              <span class="detail-value" data-i18n="detail_focus_val">Brain Games & Utility Apps</span>
-            </div>
-            <div class="detail-row">
-              <span class="detail-label"><i class="fa-brands fa-google-play"></i> <span data-i18n="detail_store_label">Publishing Platform:</span></span>
-              <span class="detail-value">Google Play Store</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Story and Studio Philosophy -->
-        <div class="about-story-card">
-          <h3 class="story-title" data-i18n="story_title">History & Philosophy of AlfGAmeX</h3>
-          <p class="story-text" data-i18n="story_p1">
-            On <strong>February 17, 2025</strong>, AlfGAmeX Studio was officially founded. I am an independent game developer crafting each project from scratch as a solo creator.
-          </p>
-          <p class="story-text" data-i18n="story_p2">
-            Currently, <strong>2 fully developed projects</strong> are successfully published on Google Play and regularly updated. For me, games and apps are more than lines of code — they are thought-provoking logic, clean user experiences, and meaningful digital tools.
+          <p class="hero-lead" data-i18n="hero_lead">
+            Independent software and game development studio led by solo engineer <strong>Alfa</strong>. We design disciplined, distraction-free Android applications and cognitive games engineered for clarity and speed.
           </p>
 
-          <div class="studio-values-grid">
-            <div class="value-item">
-              <div class="value-icon"><i class="fa-solid fa-lightbulb"></i></div>
-              <div>
-                <h4 data-i18n="value1_title">Brain Development</h4>
-                <p data-i18n="value1_desc">Engaging puzzle mechanics designed to sharpen memory, attention, and cognitive focus.</p>
-              </div>
-            </div>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero_btn_projects">
+              Explore Products
+            </a>
+            <a href="#about" class="btn btn-secondary" data-i18n="hero_btn_about">
+              About Studio
+            </a>
+          </div>
 
-            <div class="value-item">
-              <div class="value-icon"><i class="fa-solid fa-gauge-high"></i></div>
-              <div>
-                <h4 data-i18n="value2_title">High Performance</h4>
-                <p data-i18n="value2_desc">Lightweight, optimized code running smoothly offline without unnecessary bloat.</p>
-              </div>
+          <div class="hero-stats" aria-label="Studio Metrics">
+            <div class="stat-item">
+              <div class="stat-number">02</div>
+              <div class="stat-label" data-i18n="hero_stat1_label">Published Play Store Products</div>
             </div>
-
-            <div class="value-item">
-              <div class="value-icon"><i class="fa-solid fa-cube"></i></div>
-              <div>
-                <h4 data-i18n="value3_title">Sleek & Serious Design</h4>
-                <p data-i18n="value3_desc">Distraction-free, modern user interface balancing dark studio aesthetics and classic comfort.</p>
-              </div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label" data-i18n="hero_stat2_label">Independent Engineering</div>
             </div>
+            <div class="stat-item">
+              <div class="stat-number">2025</div>
+              <div class="stat-label" data-i18n="hero_stat3_label">Founded February 17</div>
+            </div>
+          </div>
+        </div>
 
-            <div class="value-item">
-              <div class="value-icon"><i class="fa-solid fa-circle-nodes"></i></div>
-              <div>
-                <h4 data-i18n="value4_title">Continuous Updates</h4>
-                <p data-i18n="value4_desc">Active enhancements, new levels, and user-driven improvements with every release.</p>
+        <!-- Hero Visual Showcase: Official Monochrome Brand Plate -->
+        <div class="hero-showcase">
+          <div class="brand-plate">
+            <div class="brand-plate-media">
+              <img src="assets/images/alfgamex-logo-full.png" alt="AlfGAmeX Official Logo" class="hero-logo-img">
+            </div>
+            <div class="brand-plate-meta">
+              <div class="plate-meta-left">
+                <span class="plate-kicker" data-i18n="plate_kicker">OFFICIAL IDENTITY</span>
+                <strong class="plate-title">AlfGAmeX Studio</strong>
+              </div>
+              <div class="plate-meta-right">
+                <span class="plate-spec" data-i18n="plate_spec">Developer Alfa &middot; Est. 17.02.2025</span>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ==================== PROJECTS SECTION ==================== -->
-  <section class="section projects-section" id="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="projects_tag"><i class="fa-brands fa-google-play"></i> Updated Portfolio</span>
-        <h2 class="section-title" data-i18n="projects_title">Our Games and Applications</h2>
-        <div class="title-underline"></div>
-        <p class="section-subtitle" data-i18n="projects_subtitle">
-          Official projects published on Google Play by AlfGAmeX. Explore the latest versions, new icons, and screenshot galleries!
-        </p>
-      </div>
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="about_eyebrow">01 / STUDIO PROFILE</span>
+          <h2 class="section-title" data-i18n="about_title">About AlfGAmeX &amp; Founder</h2>
+          <p class="section-subtitle" data-i18n="about_subtitle">
+            From initial architecture to Google Play deployment, every product is crafted independently with strict attention to detail.
+          </p>
+        </div>
 
-      <!-- Filter Controls -->
-      <div class="projects-filter">
-        <button class="filter-btn active" data-filter="all">
-          <i class="fa-solid fa-border-all"></i> <span data-i18n="filter_all">All (2)</span>
-        </button>
-        <button class="filter-btn" data-filter="game">
-          <i class="fa-solid fa-gamepad"></i> <span data-i18n="filter_games">Games (1)</span>
-        </button>
-        <button class="filter-btn" data-filter="app">
-          <i class="fa-solid fa-mobile-screen"></i> <span data-i18n="filter_apps">Apps (1)</span>
-        </button>
-      </div>
-
-      <!-- Projects Grid -->
-      <div class="projects-grid">
-
-        <!-- ================= PROJECT 1: MEMORY GAME ================= -->
-        <article class="project-card" data-category="game">
-          <div class="card-glass-header">
-            <div class="project-type-tag game-tag">
-              <i class="fa-solid fa-gamepad"></i> <span data-i18n="card_tag_game">Official Game</span>
-            </div>
-            <div class="play-badge-corner">
-              <i class="fa-brands fa-google-play"></i> Google Play
-            </div>
-          </div>
-
-          <div class="project-body">
-            <!-- Icon and Header Info -->
-            <div class="app-identity">
-              <div class="app-icon-wrap">
-                <img 
-                  src="assets/images/memory-icon.png" 
-                  alt="Memory: Brain Training Game Icon" 
-                  class="app-icon"
-                  onerror="this.src='https://play-lh.googleusercontent.com/9YVgASk8plJhGUyRpphq8R1qZNjj2kj4lo4q7E8BwQlBIm1vQ8EDDxI8qvjADWVGXiwwDak7oXasaa8XEedwcD0=s360'"
-                >
-                <span class="verified-check" title="Updated version"><i class="fa-solid fa-check"></i></span>
+        <div class="about-grid">
+          <!-- Executive Profile Card -->
+          <aside class="about-profile-card">
+            <div class="profile-head">
+              <div class="profile-avatar-wrap">
+                <img src="assets/images/alfgamex-emblem.png" alt="AlfGAmeX Studio Mark" class="profile-avatar-img">
               </div>
-              <div class="app-headings">
-                <div class="version-badge"><i class="fa-solid fa-sparkles"></i> <span data-i18n="version_badge">New Version</span></div>
-                <h3 class="app-title">Memory: Brain Training Game</h3>
-                <p class="app-developer">AlfGAmeX &bull; Developer Alfa</p>
-                <div class="app-meta-badges">
-                  <span class="meta-pill"><i class="fa-solid fa-star text-gold"></i> <span data-i18n="meta_rating">5.0 Rating</span></span>
-                  <span class="meta-pill"><i class="fa-solid fa-puzzle-piece text-violet"></i> <span data-i18n="meta_puzzle">Puzzle</span></span>
-                  <span class="meta-pill"><i class="fa-solid fa-wifi-slash text-cyan"></i> <span data-i18n="meta_offline">Offline</span></span>
-                </div>
+              <div>
+                <h3 class="profile-name">Alfa</h3>
+                <p class="profile-role" data-i18n="profile_role">Founder &amp; Solo Developer</p>
               </div>
             </div>
 
-            <!-- Screenshot / Visual Preview -->
-            <div class="app-media-preview" onclick="openAppModal('memory')">
-              <img 
-                src="assets/images/memory-screen1.jpg" 
-                alt="Memory Game Screenshot" 
-                class="screenshot-img"
-              >
-              <div class="media-overlay">
-                <span><i class="fa-solid fa-expand"></i> <span data-i18n="view_screenshots">View Screenshots</span></span>
-              </div>
+            <div class="profile-tags">
+              <span class="mono-tag" data-i18n="badge_game_dev">Game Development</span>
+              <span class="mono-tag" data-i18n="badge_android">Android Native</span>
+              <span class="mono-tag" data-i18n="badge_uiux">Systems &amp; UI</span>
             </div>
 
-            <!-- Short Description -->
-            <p class="app-description" data-i18n="memory_desc_short">
-              Boost your brain power and sharpen your focus! <strong>Memory: Brain Training Game</strong> is a premium memory puzzle designed to test recall and pattern recognition skills.
+            <dl class="profile-specs">
+              <div class="spec-row">
+                <dt data-i18n="detail_founded_label">Founded</dt>
+                <dd data-i18n="detail_founded_val">February 17, 2025</dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="detail_format_label">Structure</dt>
+                <dd data-i18n="detail_format_val">Solo Independent Studio</dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="detail_focus_label">Focus</dt>
+                <dd data-i18n="detail_focus_val">Cognitive Games &amp; Utilities</dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="detail_store_label">Distribution</dt>
+                <dd>Google Play Store</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <!-- Studio History & Philosophy -->
+          <div class="about-story-card">
+            <h3 class="story-title" data-i18n="story_title">Studio Philosophy</h3>
+            <p class="story-text" data-i18n="story_p1">
+              Founded on <strong>February 17, 2025</strong>, AlfGAmeX Studio operates as a disciplined independent software practice. Every application is designed, engineered, and maintained end-to-end without unnecessary complexity.
+            </p>
+            <p class="story-text" data-i18n="story_p2">
+              With <strong>2 live releases</strong> on Google Play and ongoing updates, our focus remains clear: purposeful software, clean typography, dependable offline performance, and respect for the user's attention.
             </p>
 
-            <!-- Key Features Chips -->
-            <div class="features-chips">
-              <span class="chip"><i class="fa-solid fa-check"></i> <span data-i18n="memory_chip1">50+ Unique Levels</span></span>
-              <span class="chip"><i class="fa-solid fa-check"></i> <span data-i18n="memory_chip2">Progressive Difficulty</span></span>
-              <span class="chip"><i class="fa-solid fa-check"></i> <span data-i18n="memory_chip3">Sleek & Serious UI</span></span>
-              <span class="chip"><i class="fa-solid fa-check"></i> <span data-i18n="memory_chip4">100% Offline Play</span></span>
-            </div>
-
-            <!-- Card Actions -->
-            <div class="card-footer-actions">
-              <a 
-                href="https://play.google.com/store/apps/details?id=com.alfgamex.Memory" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                class="btn-play-store"
-              >
-                <i class="fa-brands fa-google-play"></i>
-                <div class="btn-play-text">
-                  <small data-i18n="btn_download_from">Download on</small>
-                  <strong data-i18n="btn_download_now">Google Play</strong>
+            <div class="studio-values-grid">
+              <div class="value-item">
+                <span class="value-index">01</span>
+                <div>
+                  <h4 data-i18n="value1_title">Cognitive Focus</h4>
+                  <p data-i18n="value1_desc">Structured mechanics designed to exercise memory, recall, and sustained attention.</p>
                 </div>
-              </a>
+              </div>
 
-              <button class="btn-details-modal" onclick="openAppModal('memory')">
-                <i class="fa-solid fa-circle-info"></i>
-                <span data-i18n="btn_details">Details</span>
-              </button>
+              <div class="value-item">
+                <span class="value-index">02</span>
+                <div>
+                  <h4 data-i18n="value2_title">Native Efficiency</h4>
+                  <p data-i18n="value2_desc">Lightweight builds engineered to launch quickly and operate reliably offline.</p>
+                </div>
+              </div>
+
+              <div class="value-item">
+                <span class="value-index">03</span>
+                <div>
+                  <h4 data-i18n="value3_title">Restrained Interface</h4>
+                  <p data-i18n="value3_desc">Distraction-free layouts prioritizing clarity, hierarchy, and visual calm.</p>
+                </div>
+              </div>
+
+              <div class="value-item">
+                <span class="value-index">04</span>
+                <div>
+                  <h4 data-i18n="value4_title">Continuous Iteration</h4>
+                  <p data-i18n="value4_desc">Measured refinements, stability updates, and new features driven by real usage.</p>
+                </div>
+              </div>
             </div>
           </div>
-        </article>
+        </div>
+      </div>
+    </section>
 
-        <!-- ================= PROJECT 2: TESTMAKER.TXT ================= -->
-        <article class="project-card" data-category="app">
-          <div class="card-glass-header">
-            <div class="project-type-tag app-tag">
-              <i class="fa-solid fa-mobile-screen"></i> <span data-i18n="card_tag_app">Utility App</span>
-            </div>
-            <div class="play-badge-corner">
-              <i class="fa-brands fa-google-play"></i> Google Play
-            </div>
-          </div>
+    <!-- ==================== PRODUCTS SECTION ==================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="projects_eyebrow">02 / PORTFOLIO</span>
+          <h2 class="section-title" data-i18n="projects_title">Published Games &amp; Applications</h2>
+          <p class="section-subtitle" data-i18n="projects_subtitle">
+            Official Android releases available on Google Play. Select any product to inspect specifications and screenshots.
+          </p>
+        </div>
 
-          <div class="project-body">
-            <!-- Icon and Header Info -->
-            <div class="app-identity">
-              <div class="app-icon-wrap">
-                <img 
-                  src="assets/images/testmaker-icon.png" 
-                  alt="TestMaker.TXT App Icon" 
-                  class="app-icon"
-                  onerror="this.src='https://play-lh.googleusercontent.com/JTljdnzJghPdMxJR1rNX0iAFsKCkIwlQasx5Xbdd50EbjeBeuFdXr8-L_BfB9rZ_1QmPCnNjjaUU6loTCZCvzg=s360'"
+        <!-- Filter Controls -->
+        <div class="projects-filter" role="tablist" aria-label="Product category filter">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">
+            All (2)
+          </button>
+          <button type="button" class="filter-btn" data-filter="game" data-i18n="filter_games">
+            Games (1)
+          </button>
+          <button type="button" class="filter-btn" data-filter="app" data-i18n="filter_apps">
+            Apps (1)
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+
+          <!-- PROJECT 1: MEMORY GAME -->
+          <article class="project-card" data-category="game">
+            <div class="card-top-bar">
+              <span class="project-type-label" data-i18n="card_tag_game">GAME &middot; PUZZLE</span>
+              <span class="play-label"><i class="fa-brands fa-google-play"></i> Google Play</span>
+            </div>
+
+            <div class="project-body">
+              <div class="app-identity">
+                <div class="app-icon-wrap">
+                  <img
+                    src="assets/images/memory-icon.png"
+                    alt="Memory: Brain Training Game Icon"
+                    class="app-icon"
+                    onerror="this.src='https://play-lh.googleusercontent.com/9YVgASk8plJhGUyRpphq8R1qZNjj2kj4lo4q7E8BwQlBIm1vQ8EDDxI8qvjADWVGXiwwDak7oXasaa8XEedwcD0=s360'"
+                  >
+                </div>
+                <div class="app-headings">
+                  <h3 class="app-title">Memory: Brain Training Game</h3>
+                  <p class="app-developer" data-i18n="app_dev_line">AlfGAmeX Studio &middot; Alfa</p>
+                  <div class="app-meta-line">
+                    <span class="meta-item"><i class="fa-solid fa-star"></i> <span data-i18n="meta_rating">5.0</span></span>
+                    <span class="meta-sep">&middot;</span>
+                    <span class="meta-item" data-i18n="meta_puzzle">Logic Puzzle</span>
+                    <span class="meta-sep">&middot;</span>
+                    <span class="meta-item" data-i18n="meta_offline">Offline</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-media-preview" onclick="openAppModal('memory')" role="button" tabindex="0" aria-label="View Memory screenshots">
+                <img
+                  src="assets/images/memory-screen1.jpg"
+                  alt="Memory Game Screenshot"
+                  class="screenshot-img"
                 >
-                <span class="verified-check" title="Updated version"><i class="fa-solid fa-check"></i></span>
-              </div>
-              <div class="app-headings">
-                <div class="version-badge version-badge-app"><i class="fa-solid fa-sparkles"></i> <span data-i18n="version_badge">New Version</span></div>
-                <h3 class="app-title">TestMaker.TXT</h3>
-                <p class="app-developer">AlfGAmeX &bull; Developer Alfa</p>
-                <div class="app-meta-badges">
-                  <span class="meta-pill"><i class="fa-solid fa-star text-gold"></i> <span data-i18n="meta_rating">5.0 Rating</span></span>
-                  <span class="meta-pill"><i class="fa-solid fa-graduation-cap text-cyan"></i> <span data-i18n="meta_education">Education</span></span>
-                  <span class="meta-pill"><i class="fa-solid fa-bolt text-violet"></i> <span data-i18n="meta_fast">Fast</span></span>
+                <div class="media-overlay">
+                  <span><i class="fa-solid fa-expand"></i> <span data-i18n="view_screenshots">Inspect Gallery</span></span>
                 </div>
               </div>
-            </div>
 
-            <!-- Screenshot / Visual Preview -->
-            <div class="app-media-preview" onclick="openAppModal('testmaker')">
-              <img 
-                src="assets/images/testmaker-screen1.jpg" 
-                alt="TestMaker.TXT Screenshot" 
-                class="screenshot-img"
-              >
-              <div class="media-overlay">
-                <span><i class="fa-solid fa-expand"></i> <span data-i18n="view_screenshots">View Screenshots</span></span>
+              <p class="app-description" data-i18n="memory_desc_short">
+                A structured cognitive training puzzle built to strengthen spatial recall and pattern recognition across progressively demanding grid levels.
+              </p>
+
+              <div class="features-chips">
+                <span class="chip" data-i18n="memory_chip1">50+ Levels</span>
+                <span class="chip" data-i18n="memory_chip2">Progressive Difficulty</span>
+                <span class="chip" data-i18n="memory_chip3">Minimalist UI</span>
+                <span class="chip" data-i18n="memory_chip4">100% Offline</span>
+              </div>
+
+              <div class="card-footer-actions">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.alfgamex.Memory"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-play-store"
+                >
+                  <i class="fa-brands fa-google-play"></i>
+                  <span class="btn-play-text">
+                    <small data-i18n="btn_download_from">Available on</small>
+                    <strong data-i18n="btn_download_now">Google Play</strong>
+                  </span>
+                </a>
+
+                <button type="button" class="btn-details-modal" onclick="openAppModal('memory')">
+                  <span data-i18n="btn_details">Specifications</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
               </div>
             </div>
+          </article>
 
-            <!-- Short Description -->
-            <p class="app-description" data-i18n="testmaker_desc_short">
-              A fast and convenient educational tool to generate and take interactive tests directly from plain .TXT files. Perfect for teachers, students, and quiz enthusiasts!
+          <!-- PROJECT 2: TESTMAKER.TXT -->
+          <article class="project-card" data-category="app">
+            <div class="card-top-bar">
+              <span class="project-type-label" data-i18n="card_tag_app">APPLICATION &middot; EDUCATION</span>
+              <span class="play-label"><i class="fa-brands fa-google-play"></i> Google Play</span>
+            </div>
+
+            <div class="project-body">
+              <div class="app-identity">
+                <div class="app-icon-wrap">
+                  <img
+                    src="assets/images/testmaker-icon.png"
+                    alt="TestMaker.TXT App Icon"
+                    class="app-icon"
+                    onerror="this.src='https://play-lh.googleusercontent.com/JTljdnzJghPdMxJR1rNX0iAFsKCkIwlQasx5Xbdd50EbjeBeuFdXr8-L_BfB9rZ_1QmPCnNjjaUU6loTCZCvzg=s360'"
+                  >
+                </div>
+                <div class="app-headings">
+                  <h3 class="app-title">TestMaker.TXT</h3>
+                  <p class="app-developer" data-i18n="app_dev_line">AlfGAmeX Studio &middot; Alfa</p>
+                  <div class="app-meta-line">
+                    <span class="meta-item"><i class="fa-solid fa-star"></i> <span data-i18n="meta_rating">5.0</span></span>
+                    <span class="meta-sep">&middot;</span>
+                    <span class="meta-item" data-i18n="meta_education">Education</span>
+                    <span class="meta-sep">&middot;</span>
+                    <span class="meta-item" data-i18n="meta_fast">Lightweight</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-media-preview" onclick="openAppModal('testmaker')" role="button" tabindex="0" aria-label="View TestMaker.TXT screenshots">
+                <img
+                  src="assets/images/testmaker-screen1.jpg"
+                  alt="TestMaker.TXT Screenshot"
+                  class="screenshot-img"
+                >
+                <div class="media-overlay">
+                  <span><i class="fa-solid fa-expand"></i> <span data-i18n="view_screenshots">Inspect Gallery</span></span>
+                </div>
+              </div>
+
+              <p class="app-description" data-i18n="testmaker_desc_short">
+                A dedicated utility for converting plain <code>.TXT</code> question files into interactive multiple-choice assessments with instant scoring for educators and students.
+              </p>
+
+              <div class="features-chips">
+                <span class="chip" data-i18n="testmaker_chip1">TXT File Import</span>
+                <span class="chip" data-i18n="testmaker_chip2">Instant Scoring</span>
+                <span class="chip" data-i18n="testmaker_chip3">Multiple Choice</span>
+                <span class="chip" data-i18n="testmaker_chip4">Result Analytics</span>
+              </div>
+
+              <div class="card-footer-actions">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.alfgamex.testmakertxt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-play-store"
+                >
+                  <i class="fa-brands fa-google-play"></i>
+                  <span class="btn-play-text">
+                    <small data-i18n="btn_download_from">Available on</small>
+                    <strong data-i18n="btn_download_now">Google Play</strong>
+                  </span>
+                </a>
+
+                <button type="button" class="btn-details-modal" onclick="openAppModal('testmaker')">
+                  <span data-i18n="btn_details">Specifications</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STUDIO PRINCIPLES ==================== -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="feat_eyebrow">03 / STANDARDS</span>
+          <h2 class="section-title" data-i18n="feat_title">Engineering Principles</h2>
+          <p class="section-subtitle" data-i18n="feat_subtitle">
+            Every release adheres to four non-negotiable product standards.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-top">
+              <span class="feature-num">01</span>
+              <i class="fa-solid fa-layer-group feature-icon" aria-hidden="true"></i>
+            </div>
+            <h3 class="feature-heading" data-i18n="feat1_title">Classic &amp; Disciplined UI</h3>
+            <p class="feature-desc" data-i18n="feat1_desc">
+              Clean interfaces free from visual noise, intrusive menus, or unnecessary decorative clutter.
             </p>
+          </div>
 
-            <!-- Key Features Chips -->
-            <div class="features-chips">
-              <span class="chip"><i class="fa-solid fa-check"></i> <span data-i18n="testmaker_chip1">Import TXT Files</span></span>
-              <span class="chip"><i class="fa-solid fa-check"></i> <span data-i18n="testmaker_chip2">Real-Time Testing</span></span>
-              <span class="chip"><i class="fa-solid fa-check"></i> <span data-i18n="testmaker_chip3">Multiple Choice Questions</span></span>
-              <span class="chip"><i class="fa-solid fa-check"></i> <span data-i18n="testmaker_chip4">Performance Analytics</span></span>
+          <div class="feature-box">
+            <div class="feature-top">
+              <span class="feature-num">02</span>
+              <i class="fa-solid fa-shield-halved feature-icon" aria-hidden="true"></i>
             </div>
+            <h3 class="feature-heading" data-i18n="feat2_title">Privacy &amp; Integrity</h3>
+            <p class="feature-desc" data-i18n="feat2_desc">
+              Built in full compliance with Google Play policies with zero unauthorized data collection.
+            </p>
+          </div>
 
-            <!-- Card Actions -->
-            <div class="card-footer-actions">
-              <a 
-                href="https://play.google.com/store/apps/details?id=com.alfgamex.testmakertxt" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                class="btn-play-store"
-              >
-                <i class="fa-brands fa-google-play"></i>
-                <div class="btn-play-text">
-                  <small data-i18n="btn_download_from">Download on</small>
-                  <strong data-i18n="btn_download_now">Google Play</strong>
-                </div>
-              </a>
-
-              <button class="btn-details-modal" onclick="openAppModal('testmaker')">
-                <i class="fa-solid fa-circle-info"></i>
-                <span data-i18n="btn_details">Details</span>
-              </button>
+          <div class="feature-box">
+            <div class="feature-top">
+              <span class="feature-num">03</span>
+              <i class="fa-solid fa-mobile-screen feature-icon" aria-hidden="true"></i>
             </div>
+            <h3 class="feature-heading" data-i18n="feat3_title">Hardware Compatibility</h3>
+            <p class="feature-desc" data-i18n="feat3_desc">
+              Engineered for smooth, low-overhead performance across a broad range of Android hardware.
+            </p>
           </div>
-        </article>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== STUDIO PRINCIPLES ==================== -->
-  <section class="section features-section" id="features">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="feat_tag"><i class="fa-solid fa-shield-halved"></i> Our Principles</span>
-        <h2 class="section-title" data-i18n="feat_title">Why Choose AlfGAmeX?</h2>
-        <div class="title-underline"></div>
-        <p class="section-subtitle" data-i18n="feat_subtitle">
-          We combine enjoyable gameplay mechanics with real practical utility in every release.
-        </p>
-      </div>
-
-      <div class="features-grid">
-        <div class="feature-box">
-          <div class="feature-icon-circle">
-            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <div class="feature-box">
+            <div class="feature-top">
+              <span class="feature-num">04</span>
+              <i class="fa-solid fa-code-commit feature-icon" aria-hidden="true"></i>
+            </div>
+            <h3 class="feature-heading" data-i18n="feat4_title">Direct Accountability</h3>
+            <p class="feature-desc" data-i18n="feat4_desc">
+              User feedback is reviewed directly by developer Alfa and integrated into scheduled updates.
+            </p>
           </div>
-          <h3 class="feature-heading" data-i18n="feat1_title">Serious & Clean Design</h3>
-          <p class="feature-desc" data-i18n="feat1_desc">
-            Modern aesthetic without distracting banners or cluttered menus, optimized for visual comfort.
-          </p>
-        </div>
-
-        <div class="feature-box">
-          <div class="feature-icon-circle">
-            <i class="fa-solid fa-shield-virus"></i>
-          </div>
-          <h3 class="feature-heading" data-i18n="feat2_title">Secure & Reliable</h3>
-          <p class="feature-desc" data-i18n="feat2_desc">
-            Compliant with all Google Play security policies with zero unlawful data collection.
-          </p>
-        </div>
-
-        <div class="feature-box">
-          <div class="feature-icon-circle">
-            <i class="fa-solid fa-mobile-screen-button"></i>
-          </div>
-          <h3 class="feature-heading" data-i18n="feat3_title">Broad Device Support</h3>
-          <p class="feature-desc" data-i18n="feat3_desc">
-            Runs smoothly and efficiently across a wide variety of Android devices and screen sizes.
-          </p>
-        </div>
-
-        <div class="feature-box">
-          <div class="feature-icon-circle">
-            <i class="fa-solid fa-comments"></i>
-          </div>
-          <h3 class="feature-heading" data-i18n="feat4_title">Direct Community Feedback</h3>
-          <p class="feature-desc" data-i18n="feat4_desc">
-            Developer Alfa personally reviews community suggestions to implement them in upcoming patches.
-          </p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ==================== CONTACT SECTION ==================== -->
-  <section class="section contact-section" id="contact">
-    <div class="container">
-      <div class="contact-card">
-        <div class="contact-header">
-          <span class="contact-pill" data-i18n="contact_pill"><i class="fa-solid fa-envelope"></i> Get In Touch</span>
-          <h2 class="contact-title" data-i18n="contact_title">Contact Developer Alfa</h2>
-          <p class="contact-subtitle" data-i18n="contact_subtitle">
-            Have questions, suggestions, or game collaboration proposals? Your feedback is always welcome!
-          </p>
-        </div>
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-header">
+            <span class="section-eyebrow" data-i18n="contact_eyebrow">04 / CONTACT</span>
+            <h2 class="contact-title" data-i18n="contact_title">Get in Touch</h2>
+            <p class="contact-subtitle" data-i18n="contact_subtitle">
+              For product inquiries, partnership proposals, or technical feedback, reach out directly.
+            </p>
+          </div>
 
-        <div class="contact-methods">
-          <a href="https://play.google.com/store/apps/developer?id=Alfgamex" target="_blank" rel="noopener noreferrer" class="contact-item">
-            <div class="c-icon"><i class="fa-brands fa-google-play"></i></div>
-            <div class="c-info">
-              <span class="c-name" data-i18n="contact_play_title">Google Play Profile</span>
-              <span class="c-val" data-i18n="contact_play_sub">Alfgamex Developer Page</span>
-            </div>
-          </a>
+          <div class="contact-methods">
+            <a href="https://play.google.com/store/apps/developer?id=Alfgamex" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="c-icon"><i class="fa-brands fa-google-play"></i></div>
+              <div class="c-info">
+                <span class="c-name" data-i18n="contact_play_title">Google Play</span>
+                <span class="c-val" data-i18n="contact_play_sub">Alfgamex Developer Profile</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square c-arrow" aria-hidden="true"></i>
+            </a>
 
-          <a href="mailto:alfgamex.studio@gmail.com" class="contact-item">
-            <div class="c-icon"><i class="fa-solid fa-at"></i></div>
-            <div class="c-info">
-              <span class="c-name" data-i18n="contact_email_title">Email Address</span>
-              <span class="c-val">alfgamex.studio@gmail.com</span>
-            </div>
-          </a>
+            <a href="mailto:alfgamex.studio@gmail.com" class="contact-item">
+              <div class="c-icon"><i class="fa-regular fa-envelope"></i></div>
+              <div class="c-info">
+                <span class="c-name" data-i18n="contact_email_title">Email</span>
+                <span class="c-val">alfgamex.studio@gmail.com</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square c-arrow" aria-hidden="true"></i>
+            </a>
 
-          <div class="contact-item">
-            <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
-            <div class="c-info">
-              <span class="c-name" data-i18n="contact_loc_title">Location</span>
-              <span class="c-val" data-i18n="contact_loc_val">Uzbekistan</span>
+            <div class="contact-item contact-item-static">
+              <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="c-info">
+                <span class="c-name" data-i18n="contact_loc_title">Location</span>
+                <span class="c-val" data-i18n="contact_loc_val">Uzbekistan</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="footer-wrapper">
     <div class="container footer-container">
-      <!-- Footer Brand Column -->
       <div class="footer-col footer-about">
-        <div class="footer-logo">
-          <img src="assets/images/alfgamex-emblem.png" alt="AlfGAmeX Logo" class="footer-emblem-img">
-          <div class="logo-text">
-            <span class="part-alf">Alf</span><span class="part-game">GAme</span><span class="part-x">X</span>
-            <span class="logo-badge">STUDIO</span>
+        <a href="#home" class="footer-logo">
+          <div class="logo-emblem-wrap">
+            <img src="assets/images/alfgamex-emblem.png" alt="AlfGAmeX Logo" class="logo-emblem-img">
           </div>
-        </div>
+          <div class="logo-text-group">
+            <span class="logo-wordmark">alfgamex</span>
+            <span class="logo-divider" aria-hidden="true"></span>
+            <span class="logo-sub" data-i18n="nav_studio_tag">STUDIO</span>
+          </div>
+        </a>
         <p class="footer-desc" data-i18n="footer_desc">
-          Independent indie game and software development studio. Crafting high-quality, thoughtful digital experiences.
+          Independent mobile game and software engineering studio. Precision digital products designed for clarity.
         </p>
-        <div class="footer-est-info">
-          <i class="fa-regular fa-calendar-check"></i>
-          <span data-i18n="footer_est">Founded: <strong>February 17, 2025</strong></span>
-        </div>
+        <p class="footer-est-info" data-i18n="footer_est">
+          Founded February 17, 2025 &middot; Uzbekistan
+        </p>
       </div>
 
-      <!-- Quick Links -->
       <div class="footer-col">
-        <h4 class="footer-heading" data-i18n="footer_quick_links">Quick Links</h4>
+        <h4 class="footer-heading" data-i18n="footer_quick_links">Navigation</h4>
         <ul class="footer-links">
-          <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="nav_home">Home</span></a></li>
-          <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="nav_about">About Us</span></a></li>
-          <li><a href="#projects"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="nav_projects">Games & Apps</span></a></li>
-          <li><a href="#features"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="nav_features">Principles</span></a></li>
-          <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+          <li><a href="#home" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" data-i18n="nav_about">About</a></li>
+          <li><a href="#projects" data-i18n="nav_projects">Products</a></li>
+          <li><a href="#features" data-i18n="nav_features">Principles</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
         </ul>
       </div>
 
-      <!-- Projects Column -->
       <div class="footer-col">
-        <h4 class="footer-heading" data-i18n="footer_play_projects">Play Store Projects</h4>
+        <h4 class="footer-heading" data-i18n="footer_play_projects">Products</h4>
         <ul class="footer-links">
           <li>
             <a href="https://play.google.com/store/apps/details?id=com.alfgamex.Memory" target="_blank" rel="noopener noreferrer">
-              <i class="fa-solid fa-gamepad"></i> Memory: Brain Training Game
+              Memory: Brain Training Game
             </a>
           </li>
           <li>
             <a href="https://play.google.com/store/apps/details?id=com.alfgamex.testmakertxt" target="_blank" rel="noopener noreferrer">
-              <i class="fa-solid fa-file-code"></i> TestMaker.TXT
+              TestMaker.TXT
+            </a>
+          </li>
+          <li>
+            <a href="https://play.google.com/store/apps/developer?id=Alfgamex" target="_blank" rel="noopener noreferrer" data-i18n="footer_all_play">
+              Google Play Store Profile
             </a>
           </li>
         </ul>
       </div>
 
-      <!-- Developer Info -->
       <div class="footer-col">
-        <h4 class="footer-heading" data-i18n="footer_dev_title">Developer</h4>
-        <div class="footer-dev-badge">
-          <div class="f-dev-icon"><i class="fa-solid fa-user-gear"></i></div>
-          <div>
-            <strong data-i18n="footer_dev_lead">Developer: Alfa</strong>
-            <p data-i18n="footer_dev_sub">Solo Indie Game Developer</p>
-          </div>
-        </div>
-        <div class="footer-copyright-note" data-i18n="footer_dev_note">
-          Every line of code crafted with care and dedication.
-        </div>
+        <h4 class="footer-heading" data-i18n="footer_dev_title">Studio</h4>
+        <p class="footer-dev-line" data-i18n="footer_dev_lead">Lead Developer: Alfa</p>
+        <p class="footer-dev-sub" data-i18n="footer_dev_sub">Solo Indie Software Studio</p>
+        <p class="footer-dev-mail"><a href="mailto:alfgamex.studio@gmail.com">alfgamex.studio@gmail.com</a></p>
       </div>
     </div>
 
-    <!-- Bottom Copyright Bar -->
     <div class="footer-bottom-bar">
       <div class="container footer-bottom-content">
-        <p>&copy; 2025 - 2026 <strong>AlfGAmeX Studio</strong>. <span data-i18n="footer_rights">All rights reserved.</span></p>
-        <p class="footer-credit" data-i18n="footer_dev_credit">Developer: <strong>Alfa</strong> &bull; Founded: <strong>17.02.2025</strong></p>
+        <p>&copy; 2025 &ndash; 2026 <strong>AlfGAmeX Studio</strong>. <span data-i18n="footer_rights">All rights reserved.</span></p>
+        <p class="footer-credit" data-i18n="footer_dev_credit">Alfa &middot; Est. 17.02.2025</p>
       </div>
     </div>
   </footer>
 
   <!-- ==================== APP DETAILS MODAL ==================== -->
-  <div class="modal-backdrop" id="appModal" aria-hidden="true">
+  <div class="modal-backdrop" id="appModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalAppTitle">
     <div class="modal-dialog">
-      <button class="modal-close" onclick="closeAppModal()" aria-label="Close">
+      <button type="button" class="modal-close" onclick="closeAppModal()" aria-label="Close">
         <i class="fa-solid fa-xmark"></i>
       </button>
 
@@ -692,38 +626,33 @@
           <h3 id="modalAppTitle">App Title</h3>
           <p id="modalAppCategory" class="modal-cat">Category</p>
           <div class="modal-meta-row">
-            <span class="badge-star"><i class="fa-solid fa-star"></i> 5.0</span>
-            <span class="badge-dev">AlfGAmeX (Alfa)</span>
-            <span class="badge-ver">Google Play</span>
+            <span class="modal-badge">5.0 ★</span>
+            <span class="modal-badge">AlfGAmeX</span>
+            <span class="modal-badge">Google Play</span>
           </div>
         </div>
       </div>
 
       <div class="modal-body">
-        <!-- Screenshot Gallery with Thumbnails -->
         <div class="modal-media-wrapper">
           <img id="modalScreenshot" src="" alt="App Screenshot" class="modal-screenshot">
         </div>
         <div class="modal-thumbnails" id="modalThumbnails"></div>
 
-        <div class="modal-section-title">
-          <i class="fa-solid fa-file-lines"></i> <span data-i18n="modal_about_heading">About Game / Application</span>
-        </div>
+        <div class="modal-section-title" data-i18n="modal_about_heading">Overview</div>
         <div id="modalAppDesc" class="modal-desc-content"></div>
 
-        <div class="modal-section-title">
-          <i class="fa-solid fa-list-check"></i> <span data-i18n="modal_feat_heading">Key Features</span>
-        </div>
+        <div class="modal-section-title" data-i18n="modal_feat_heading">Key Specifications</div>
         <ul id="modalAppFeatures" class="modal-features-list"></ul>
       </div>
 
       <div class="modal-footer">
-        <button class="btn-copy-link" id="modalCopyBtn" onclick="copyCurrentAppLink()">
-          <i class="fa-solid fa-copy"></i>
+        <button type="button" class="btn-copy-link" id="modalCopyBtn" onclick="copyCurrentAppLink()">
+          <i class="fa-regular fa-copy"></i>
           <span data-i18n="modal_btn_copy">Copy Link</span>
         </button>
 
-        <a id="modalPlayLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary-neon">
+        <a id="modalPlayLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
           <i class="fa-brands fa-google-play"></i>
           <span data-i18n="modal_btn_play">Open in Google Play</span>
         </a>
@@ -732,8 +661,8 @@
   </div>
 
   <!-- Toast Notification -->
-  <div class="toast-notification" id="toastNotification">
-    <i class="fa-solid fa-circle-check"></i>
+  <div class="toast-notification" id="toastNotification" role="status" aria-live="polite">
+    <i class="fa-solid fa-check"></i>
     <span id="toastMsg">Notification</span>
   </div>
 

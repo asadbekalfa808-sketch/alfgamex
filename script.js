@@ -1,235 +1,227 @@
 /**
  * ALFGAMEX STUDIO - OFFICIAL SCRIPT
- * Multi-Language (EN/UZ) & Dual Theme (Dark/Light)
+ * Multi-Language (EN/UZ) & Dual Monochrome Theme (Dark/Light)
  * Developer: Alfa | Founded: February 17, 2025
  */
 
 // ================= COMPLETE TRANSLATION DICTIONARY =================
 const TRANSLATIONS = {
   en: {
-    doc_title: "AlfGAmeX Studio | Official Independent Game Studio",
-    top_est: "Studio founded: <strong>February 17, 2025</strong>",
-    top_status: "Solo Indie Game Studio &bull; Developer Alfa",
+    doc_title: "AlfGAmeX Studio | Independent Game & Software Studio",
+    nav_studio_tag: "STUDIO",
     nav_home: "Home",
-    nav_about: "About Us",
-    nav_projects: "Games & Apps",
+    nav_about: "About",
+    nav_projects: "Products",
     nav_features: "Principles",
     nav_contact: "Contact",
     theme_dark: "Dark",
     theme_light: "Light",
-    hero_badge: "AlfGAmeX Studio &bull; Founded: Feb 17, 2025",
-    hero_subtitle: "GAME STUDIO",
-    hero_lead: "The realm of intellectual mobile games and useful daily applications created by solo indie game developer <strong>Alfa</strong>. Every project is crafted with high quality, modern logic, and brain-sharpening entertainment.",
-    hero_btn_about: "About Us",
-    hero_btn_projects: "Our Games & Apps",
-    hero_stat1_label: "Published Play Store Projects",
-    hero_stat2_label: "Solo Indie Development",
-    hero_stat3_label: "Founded on February 17",
-    emblem_tag: '<i class="fa-solid fa-certificate"></i> Official Emblem',
-    emblem_dev: "Developer Alfa &bull; Est. 17.02.2025",
-    emblem_status: "Active",
-    badge_float1: "Memory Game v2",
-    badge_float2: "TestMaker.TXT Pro",
-    about_tag: '<i class="fa-solid fa-id-card"></i> Solo Game Developer',
-    about_title: "About Us & Developer Alfa",
-    about_subtitle: "AlfGAmeX Studio is the creative platform of a solo developer who turned passion into published Google Play products.",
-    profile_role: "Solo Indie Game & Android Developer",
-    badge_game_dev: "Game Dev",
+    hero_eyebrow: "ALFGAMEX STUDIO &middot; EST. FEBRUARY 17, 2025",
+    hero_title: "Precision Mobile Games &amp; Essential Utilities.",
+    hero_lead: "Independent software and game development studio led by solo engineer <strong>Alfa</strong>. We design disciplined, distraction-free Android applications and cognitive games engineered for clarity and speed.",
+    hero_btn_projects: "Explore Products",
+    hero_btn_about: "About Studio",
+    hero_stat1_label: "Published Play Store Products",
+    hero_stat2_label: "Independent Engineering",
+    hero_stat3_label: "Founded February 17",
+    plate_kicker: "OFFICIAL IDENTITY",
+    plate_spec: "Developer Alfa &middot; Est. 17.02.2025",
+    about_eyebrow: "01 / STUDIO PROFILE",
+    about_title: "About AlfGAmeX &amp; Founder",
+    about_subtitle: "From initial architecture to Google Play deployment, every product is crafted independently with strict attention to detail.",
+    profile_role: "Founder &amp; Solo Developer",
+    badge_game_dev: "Game Development",
     badge_android: "Android Native",
-    badge_uiux: "UI/UX Design",
-    detail_founded_label: "Founded:",
+    badge_uiux: "Systems &amp; UI",
+    detail_founded_label: "Founded",
     detail_founded_val: "February 17, 2025",
-    detail_format_label: "Work Format:",
-    detail_format_val: "Solo Developer",
-    detail_focus_label: "Primary Focus:",
-    detail_focus_val: "Brain Games & Utility Apps",
-    detail_store_label: "Publishing Platform:",
-    story_title: "History & Philosophy of AlfGAmeX",
-    story_p1: "On <strong>February 17, 2025</strong>, AlfGAmeX Studio was officially founded. I am an independent game developer crafting each project from scratch as a solo creator.",
-    story_p2: "Currently, <strong>2 fully developed projects</strong> are successfully published on Google Play and regularly updated. For me, games and apps are more than lines of code — they are thought-provoking logic, clean user experiences, and meaningful digital tools.",
-    value1_title: "Brain Development",
-    value1_desc: "Engaging puzzle mechanics designed to sharpen memory, attention, and cognitive focus.",
-    value2_title: "High Performance",
-    value2_desc: "Lightweight, optimized code running smoothly offline without unnecessary bloat.",
-    value3_title: "Sleek & Serious Design",
-    value3_desc: "Distraction-free, modern user interface balancing dark studio aesthetics and classic comfort.",
-    value4_title: "Continuous Updates",
-    value4_desc: "Active enhancements, new levels, and user-driven improvements with every release.",
-    projects_tag: '<i class="fa-brands fa-google-play"></i> Updated Portfolio',
-    projects_title: "Our Games and Applications",
-    projects_subtitle: "Official projects published on Google Play by AlfGAmeX. Explore the latest versions, new icons, and screenshot galleries!",
+    detail_format_label: "Structure",
+    detail_format_val: "Solo Independent Studio",
+    detail_focus_label: "Focus",
+    detail_focus_val: "Cognitive Games &amp; Utilities",
+    detail_store_label: "Distribution",
+    story_title: "Studio Philosophy",
+    story_p1: "Founded on <strong>February 17, 2025</strong>, AlfGAmeX Studio operates as a disciplined independent software practice. Every application is designed, engineered, and maintained end-to-end without unnecessary complexity.",
+    story_p2: "With <strong>2 live releases</strong> on Google Play and ongoing updates, our focus remains clear: purposeful software, clean typography, dependable offline performance, and respect for the user's attention.",
+    value1_title: "Cognitive Focus",
+    value1_desc: "Structured mechanics designed to exercise memory, recall, and sustained attention.",
+    value2_title: "Native Efficiency",
+    value2_desc: "Lightweight builds engineered to launch quickly and operate reliably offline.",
+    value3_title: "Restrained Interface",
+    value3_desc: "Distraction-free layouts prioritizing clarity, hierarchy, and visual calm.",
+    value4_title: "Continuous Iteration",
+    value4_desc: "Measured refinements, stability updates, and new features driven by real usage.",
+    projects_eyebrow: "02 / PORTFOLIO",
+    projects_title: "Published Games &amp; Applications",
+    projects_subtitle: "Official Android releases available on Google Play. Select any product to inspect specifications and screenshots.",
     filter_all: "All (2)",
     filter_games: "Games (1)",
     filter_apps: "Apps (1)",
-    card_tag_game: "Official Game",
-    card_tag_app: "Utility App",
-    version_badge: "New Version",
-    meta_rating: "5.0 Rating",
-    meta_puzzle: "Puzzle",
+    card_tag_game: "GAME &middot; PUZZLE",
+    card_tag_app: "APPLICATION &middot; EDUCATION",
+    app_dev_line: "AlfGAmeX Studio &middot; Alfa",
+    meta_rating: "5.0",
+    meta_puzzle: "Logic Puzzle",
     meta_offline: "Offline",
     meta_education: "Education",
-    meta_fast: "Fast",
-    view_screenshots: "View Screenshots",
-    memory_desc_short: "Boost your brain power and sharpen your focus! <strong>Memory: Brain Training Game</strong> is a premium memory puzzle designed to test recall and pattern recognition skills.",
-    testmaker_desc_short: "A fast and convenient educational tool to generate and take interactive tests directly from plain .TXT files. Perfect for teachers, students, and quiz enthusiasts!",
-    memory_chip1: "50+ Unique Levels",
+    meta_fast: "Lightweight",
+    view_screenshots: "Inspect Gallery",
+    memory_desc_short: "A structured cognitive training puzzle built to strengthen spatial recall and pattern recognition across progressively demanding grid levels.",
+    testmaker_desc_short: "A dedicated utility for converting plain <code>.TXT</code> question files into interactive multiple-choice assessments with instant scoring for educators and students.",
+    memory_chip1: "50+ Levels",
     memory_chip2: "Progressive Difficulty",
-    memory_chip3: "Sleek & Serious UI",
-    memory_chip4: "100% Offline Play",
-    testmaker_chip1: "Import TXT Files",
-    testmaker_chip2: "Real-Time Testing",
-    testmaker_chip3: "Multiple Choice Questions",
-    testmaker_chip4: "Performance Analytics",
-    btn_download_from: "Download on",
+    memory_chip3: "Minimalist UI",
+    memory_chip4: "100% Offline",
+    testmaker_chip1: "TXT File Import",
+    testmaker_chip2: "Instant Scoring",
+    testmaker_chip3: "Multiple Choice",
+    testmaker_chip4: "Result Analytics",
+    btn_download_from: "Available on",
     btn_download_now: "Google Play",
-    btn_details: "Details",
-    feat_tag: '<i class="fa-solid fa-shield-halved"></i> Our Principles',
-    feat_title: "Why Choose AlfGAmeX?",
-    feat_subtitle: "We combine enjoyable gameplay mechanics with real practical utility in every release.",
-    feat1_title: "Serious & Clean Design",
-    feat1_desc: "Modern aesthetic without distracting banners or cluttered menus, optimized for visual comfort.",
-    feat2_title: "Secure & Reliable",
-    feat2_desc: "Compliant with all Google Play security policies with zero unlawful data collection.",
-    feat3_title: "Broad Device Support",
-    feat3_desc: "Runs smoothly and efficiently across a wide variety of Android devices and screen sizes.",
-    feat4_title: "Direct Community Feedback",
-    feat4_desc: "Developer Alfa personally reviews community suggestions to implement them in upcoming patches.",
-    contact_pill: '<i class="fa-solid fa-envelope"></i> Get In Touch',
-    contact_title: "Contact Developer Alfa",
-    contact_subtitle: "Have questions, suggestions, or game collaboration proposals? Your feedback is always welcome!",
-    contact_play_title: "Google Play Profile",
-    contact_play_sub: "Alfgamex Developer Page",
-    contact_email_title: "Email Address",
+    btn_details: "Specifications",
+    feat_eyebrow: "03 / STANDARDS",
+    feat_title: "Engineering Principles",
+    feat_subtitle: "Every release adheres to four non-negotiable product standards.",
+    feat1_title: "Classic &amp; Disciplined UI",
+    feat1_desc: "Clean interfaces free from visual noise, intrusive menus, or unnecessary decorative clutter.",
+    feat2_title: "Privacy &amp; Integrity",
+    feat2_desc: "Built in full compliance with Google Play policies with zero unauthorized data collection.",
+    feat3_title: "Hardware Compatibility",
+    feat3_desc: "Engineered for smooth, low-overhead performance across a broad range of Android hardware.",
+    feat4_title: "Direct Accountability",
+    feat4_desc: "User feedback is reviewed directly by developer Alfa and integrated into scheduled updates.",
+    contact_eyebrow: "04 / CONTACT",
+    contact_title: "Get in Touch",
+    contact_subtitle: "For product inquiries, partnership proposals, or technical feedback, reach out directly.",
+    contact_play_title: "Google Play",
+    contact_play_sub: "Alfgamex Developer Profile",
+    contact_email_title: "Email",
     contact_loc_title: "Location",
     contact_loc_val: "Uzbekistan",
-    footer_desc: "Independent indie game and software development studio. Crafting high-quality, thoughtful digital experiences.",
-    footer_est: "Founded: <strong>February 17, 2025</strong>",
-    footer_quick_links: "Quick Links",
-    footer_play_projects: "Play Store Projects",
-    footer_dev_title: "Developer",
-    footer_dev_lead: "Developer: Alfa",
-    footer_dev_sub: "Solo Indie Game Developer",
-    footer_dev_note: "Every line of code crafted with care and dedication.",
+    footer_desc: "Independent mobile game and software engineering studio. Precision digital products designed for clarity.",
+    footer_est: "Founded February 17, 2025 &middot; Uzbekistan",
+    footer_quick_links: "Navigation",
+    footer_play_projects: "Products",
+    footer_all_play: "Google Play Store Profile",
+    footer_dev_title: "Studio",
+    footer_dev_lead: "Lead Developer: Alfa",
+    footer_dev_sub: "Solo Indie Software Studio",
     footer_rights: "All rights reserved.",
-    footer_dev_credit: "Developer: <strong>Alfa</strong> &bull; Founded: <strong>17.02.2025</strong>",
-    modal_about_heading: "About Game / Application",
-    modal_feat_heading: "Key Features",
+    footer_dev_credit: "Alfa &middot; Est. 17.02.2025",
+    modal_about_heading: "Overview",
+    modal_feat_heading: "Key Specifications",
     modal_btn_copy: "Copy Link",
     modal_btn_play: "Open in Google Play",
-    toast_copied: "Google Play link copied to clipboard!",
-    toast_lang_switched: "Language switched to English"
+    toast_copied: "Google Play link copied to clipboard",
+    toast_lang_switched: "Language set to English"
   },
   uz: {
-    doc_title: "AlfGAmeX Studio | Rasmiy Mustaqil O'yin Studiyasi",
-    top_est: "Studiya asos solingan sana: <strong>17-fevral, 2025-yil</strong>",
-    top_status: "Mustaqil (Solo) Indie Game Studio &bull; Dasturchi Alfa",
+    doc_title: "AlfGAmeX Studio | Mustaqil O'yin va Dasturlar Studiyasi",
+    nav_studio_tag: "STUDIO",
     nav_home: "Asosiy",
-    nav_about: "Biz haqimizda",
-    nav_projects: "O'yin & Ilovalar",
+    nav_about: "Studiya haqida",
+    nav_projects: "Mahsulotlar",
     nav_features: "Tamoyillar",
     nav_contact: "Aloqa",
     theme_dark: "Tungi",
     theme_light: "Kunduzgi",
-    hero_badge: "AlfGAmeX Studio &bull; Asos solingan: 17-fevral, 2025",
-    hero_subtitle: "GAME STUDIO",
-    hero_lead: "Mustaqil game dasturchisi <strong>Alfa</strong> tomonidan yaratilgan intellektual mobil o'yinlar va qulay kundalik ilovalar. Har bir loyiha yuqori sifat, zamonaviy mantiq va aqliy rivojlanishga qaratilgan.",
-    hero_btn_about: "Biz haqimizda",
-    hero_btn_projects: "Bizning o'yin va ilovalarimiz",
-    hero_stat1_label: "Nashr etilgan Play Store Loyihasi",
-    hero_stat2_label: "Solo Indie Ishlanma",
-    hero_stat3_label: "17-Fevralda Asos Solingan",
-    emblem_tag: '<i class="fa-solid fa-certificate"></i> Rasmiy Emblema',
-    emblem_dev: "Dasturchi Alfa &bull; Est. 17.02.2025",
-    emblem_status: "Faol",
-    badge_float1: "Memory Game v2",
-    badge_float2: "TestMaker.TXT Pro",
-    about_tag: '<i class="fa-solid fa-id-card"></i> Mustaqil Game Dasturchi',
-    about_title: "Biz haqimizda & Dasturchi Alfa",
-    about_subtitle: "AlfGAmeX Studio — g'oyadan Google Play'dagi real mahsulotgacha o'z bilimi va mustaqil mehnati bilan yetib kelgan solo dasturchining ijodiy platformasi.",
-    profile_role: "Solo Indie Game & Android Dasturchisi",
-    badge_game_dev: "Game Dev",
+    hero_eyebrow: "ALFGAMEX STUDIO &middot; 2025-YIL 17-FEVRALDA ASOS SOLINGAN",
+    hero_title: "Aniqlik bilan yaratilgan mobil o'yinlar va foydali dasturlar.",
+    hero_lead: "Mustaqil dasturchi <strong>Alfa</strong> boshchiligidagi mobil o'yin va ilovalar studiyasi. Biz tezkor, ortiqcha bezaklarsiz va foydalanuvchi diqqatini qadrlaydigan jiddiy Android mahsulotlarini yaratamiz.",
+    hero_btn_projects: "Mahsulotlarni ko'rish",
+    hero_btn_about: "Studiya haqida",
+    hero_stat1_label: "Google Play'dagi mahsulotlar",
+    hero_stat2_label: "Mustaqil muhandislik",
+    hero_stat3_label: "17-fevralda asos solingan",
+    plate_kicker: "RASMIY IDENTIKA",
+    plate_spec: "Dasturchi Alfa &middot; Est. 17.02.2025",
+    about_eyebrow: "01 / STUDIYA PROFILI",
+    about_title: "AlfGAmeX va Asoschi haqida",
+    about_subtitle: "Arxitekturadan tortib Google Play'da e'lon qilishgacha har bir mahsulot mustaqil va sinchkovlik bilan ishlab chiqiladi.",
+    profile_role: "Asoschi va Yakkaxon Dasturchi",
+    badge_game_dev: "O'yin ishlab chiqish",
     badge_android: "Android Native",
-    badge_uiux: "UI/UX Dizayn",
-    detail_founded_label: "Asos solingan:",
+    badge_uiux: "Tizim va UI",
+    detail_founded_label: "Asos solingan",
     detail_founded_val: "17-fevral, 2025-yil",
-    detail_format_label: "Ishlash formati:",
-    detail_format_val: "Yolg'iz (Solo Developer)",
-    detail_focus_label: "Asosiy yo'nalish:",
-    detail_focus_val: "Brain Games & Utility Apps",
-    detail_store_label: "Tarqatish maydoni:",
-    story_title: "AlfGAmeX Tarixi va Falsafasi",
-    story_p1: "<strong>2025-yilning 17-fevralida</strong> AlfGAmeX studiyasiga asos solindi. Men yangi mustaqil game dasturchiman va barcha loyihalarni noldan boshlab yolg'iz (solo) tarzda ishlab chiqaman.",
-    story_p2: "Hozirda Google Play do'konida <strong>2 ta to'liq real loyiham</strong> muvaffaqiyatli nashr etilgan va doimiy ravishda yangilanib bormoqda. Men uchun har bir loyiha shunchaki kod emas — bu aql charxlovchi mantiq, qulay interfeys va insonlarning vaqtini unumli o'tkazishga ko'maklashuvchi yechimdir.",
-    value1_title: "Aqliy Rivojlanish",
-    value1_desc: "Mantiqiy, xotirani mustahkamlovchi va diqqatni oshiruvchi o'yin mexanikasi.",
-    value2_title: "Yuqori Ishlash Tezligi",
-    value2_desc: "Keraksiz yuklamalarsiz, optimallashtirilgan va oflayn rejimda ham barqaror ishlovchi kod.",
-    value3_title: "Jiddiy va Sof Dizayn",
-    value3_desc: "Oddiy, tushunarli, zamonaviy va chalg'itmaydigan foydalanuvchi interfeysi.",
-    value4_title: "Doimiy Yangilanishlar",
-    value4_desc: "Foydalanuvchilar fikr-mulohazalari asosida muntazam yaxshilanishlar va yangi bosqichlar.",
-    projects_tag: '<i class="fa-brands fa-google-play"></i> Yangilangan Portfolio',
-    projects_title: "Bizning O'yin va Ilovalarimiz",
-    projects_subtitle: "AlfGAmeX tomonidan Google Play do'koniga rasman yuklangan loyihalar. Yangi versiyalar, yangilangan ikonkalar va skrinshotlar bilan tanishing!",
+    detail_format_label: "Format",
+    detail_format_val: "Mustaqil Solo Studiya",
+    detail_focus_label: "Yo'nalish",
+    detail_focus_val: "Intellektual o'yinlar va utilitlar",
+    detail_store_label: "Platforma",
+    story_title: "Studiya falsafasi",
+    story_p1: "<strong>2025-yil 17-fevralda</strong> tashkil etilgan AlfGAmeX Studio intizomli mustaqil dasturiy ta'minot studiyasi sifatida faoliyat yuritadi. Har bir ilova ortiqcha murakkabliklarsiz, boshidan oxirigacha mustaqil loyihalanadi va qo'llab-quvvatlanadi.",
+    story_p2: "Google Play'da <strong>2 ta faol mahsulot</strong> va muntazam yangilanishlar bilan bizning maqsadimiz aniq: amaliy foyda keltiruvchi kod, toza tipografika, barqaror oflayn ishlash va foydalanuvchi e'tiboriga hurmat.",
+    value1_title: "Aqliy diqqat",
+    value1_desc: "Xotira, eslab qolish va diqqatni jamlashni mustahkamlashga qaratilgan mantiqiy mexanika.",
+    value2_title: "Yuqori samaradorlik",
+    value2_desc: "Tez ishga tushadigan va internet talab qilmaydigan yengil hamda barqaror tuzilma.",
+    value3_title: "Jiddiy interfeys",
+    value3_desc: "Aniqlik, iyerarxiya va vizual osoyishtalikni birinchi o'ringa qo'yuvchi sof dizayn.",
+    value4_title: "Izchil takomillashtirish",
+    value4_desc: "Haqiqiy foydalanish tajribasiga asoslangan barqarorlik yangilanishlari va rivojlanish.",
+    projects_eyebrow: "02 / PORTFOLIO",
+    projects_title: "Nashr etilgan o'yin va ilovalar",
+    projects_subtitle: "Google Play'da rasman mavjud Android loyihalari. Texnik tafsilotlar va ekran tasvirlarini ko'rish uchun mahsulotni tanlang.",
     filter_all: "Barchasi (2)",
     filter_games: "O'yinlar (1)",
     filter_apps: "Ilovalar (1)",
-    card_tag_game: "Rasmiy O'yin",
-    card_tag_app: "Foydali Ilova",
-    version_badge: "Yangi Versiya",
-    meta_rating: "5.0 Reyting",
-    meta_puzzle: "Boshqotirma",
+    card_tag_game: "O'YIN &middot; BOSHQOTIRMA",
+    card_tag_app: "ILOVA &middot; TA'LIM",
+    app_dev_line: "AlfGAmeX Studio &middot; Alfa",
+    meta_rating: "5.0",
+    meta_puzzle: "Mantiqiy boshqotirma",
     meta_offline: "Oflayn",
     meta_education: "Ta'lim",
-    meta_fast: "Tezkor",
-    view_screenshots: "Skrinshotlarni ko'rish",
-    memory_desc_short: "Miyangizni charxlang va diqqatingizni oshiring! <strong>Memory: Brain Training Game</strong> — eslab qolish qobiliyatini va vizual naqshlarni topish mahoratini sinovdan o'tkazuvchi yuqori sifatli intellektual boshqotirma o'yini.",
-    testmaker_desc_short: "Oddiy .TXT formatdagi matnli fayllardan bir zumda interaktiv testlar yaratish va ularni yechish uchun qulay ta'lim ilovasi. O'qituvchilar, talabalar va test tuzuvchilar uchun ideal yordamchi!",
-    memory_chip1: "50+ Takrorlanmas Bosqich",
-    memory_chip2: "Rivojlanuvchi Qiyinchilik",
-    memory_chip3: "Minimalist & Jiddiy UI",
-    memory_chip4: "100% Oflayn O'yin",
-    testmaker_chip1: "TXT Fayllarni Import Qilish",
-    testmaker_chip2: "Real-Vaqtda Test Yechish",
-    testmaker_chip3: "Ko'p Tanlovli Savollar",
-    testmaker_chip4: "Natijalar Tahlili",
-    btn_download_from: "Google Play'dan",
-    btn_download_now: "Yuklab Olish",
-    btn_details: "Batafsil",
-    feat_tag: '<i class="fa-solid fa-shield-halved"></i> Bizning Tamoyillar',
-    feat_title: "Nega AlfGAmeX Loyihalari?",
-    feat_subtitle: "Biz har bir o'yinda qiziqarli mexanika va har bir dasturda haqiqiy amaliy qulaylikni ta'minlaymiz.",
-    feat1_title: "Jiddiy va Toza Dizayn",
-    feat1_desc: "Ortiqcha chalg'ituvchi unsurlarsiz, ko'zni toliqtirmaydigan qorong'u va klassik yorug' interfeys uyg'unligi.",
-    feat2_title: "Xavfsiz va Ishonchli",
-    feat2_desc: "Google Play xavfsizlik standartlariga to'liq javob beruvchi, shaxsiy ma'lumotlarni noqonuniy yig'maydigan toza kod.",
-    feat3_title: "Qurilmalarga Moslashuvchan",
-    feat3_desc: "Har qanday zamonaviy va avvalgi avlod Android smartfonlarida tez, yengil va qotmasdan ishlaydi.",
-    feat4_title: "Foydalanuvchi Bilan Aloqa",
-    feat4_desc: "Dasturchi Alfa har bir fikr va taklifni shaxsan o'rganib chiqib, yangi versiyalarda amalga oshiradi.",
-    contact_pill: '<i class="fa-solid fa-envelope"></i> Bog\'lanish',
-    contact_title: "Dasturchi Alfa Bilan Aloqa",
-    contact_subtitle: "Savollaringiz, takliflaringiz yoki hamkorlik g'oyalaringiz bormi? Fikr-mulohazangiz biz uchun juda qadrli!",
-    contact_play_title: "Google Play Profil",
+    meta_fast: "Yengil",
+    view_screenshots: "Galereyani ochish",
+    memory_desc_short: "Bosqichma-bosqich murakkablashuvchi to'r darajalari orqali fazoviy xotira va naqshlarni eslab qolish qobiliyatini mustahkamlovchi intellektual o'yin.",
+    testmaker_desc_short: "O'qituvchi va talabalar uchun oddiy <code>.TXT</code> savol fayllarini bir zumda tezkor baholash tizimiga ega interaktiv testlarga aylantiruvchi amaliy vosita.",
+    memory_chip1: "50+ bosqich",
+    memory_chip2: "O'sib boruvchi qiyinchilik",
+    memory_chip3: "Minimalist UI",
+    memory_chip4: "100% Oflayn",
+    testmaker_chip1: "TXT fayl importi",
+    testmaker_chip2: "Tezkor baholash",
+    testmaker_chip3: "Ko'p tanlovli testlar",
+    testmaker_chip4: "Natijalar tahlili",
+    btn_download_from: "Yuklab olish:",
+    btn_download_now: "Google Play",
+    btn_details: "Tafsilotlar",
+    feat_eyebrow: "03 / STANDARTLAR",
+    feat_title: "Muhandislik tamoyillari",
+    feat_subtitle: "Har bir nashr to'rtta qat'iy sifat standartiga javob beradi.",
+    feat1_title: "Klassik va vazmin UI",
+    feat1_desc: "Vizual shovqin, chalg'ituvchi menyular va keraksiz bezaklardan xoli toza interfeys.",
+    feat2_title: "Maxfiylik va halollik",
+    feat2_desc: "Google Play xavfsizlik talablariga to'liq mos, foydalanuvchi ma'lumotlarini noqonuniy yig'maydigan tizim.",
+    feat3_title: "Keng qurilma mosligi",
+    feat3_desc: "Turli xil Android smartfonlarida kam resurs sarfi bilan silliq va barqaror ishlash.",
+    feat4_title: "To'g'ridan-to'g'ri mas'uliyat",
+    feat4_desc: "Foydalanuvchilar fikr-mulohazalari shaxsan dasturchi Alfa tomonidan ko'rib chiqilib, yangilanishlarga kiritiladi.",
+    contact_eyebrow: "04 / ALOQA",
+    contact_title: "Bog'lanish",
+    contact_subtitle: "Mahsulotlar bo'yicha savollar, hamkorlik takliflari yoki texnik fikr-mulohazalar uchun to'g'ridan-to'g'ri murojaat qiling.",
+    contact_play_title: "Google Play",
     contact_play_sub: "Alfgamex Dasturchi Sahifasi",
-    contact_email_title: "Email Pochta",
+    contact_email_title: "Elektron pochta",
     contact_loc_title: "Joylashuv",
     contact_loc_val: "O'zbekiston",
-    footer_desc: "Mustaqil indie o'yin va ilovalar studiyasi. Sifat, samimiylik va intellektual mobil loyihalar makoni.",
-    footer_est: "Asos solingan: <strong>17-fevral, 2025-yil</strong>",
-    footer_quick_links: "Tezkor Havolalar",
-    footer_play_projects: "Play Store Loyihalari",
-    footer_dev_title: "Dasturchi",
-    footer_dev_lead: "Dasturchi: Alfa",
-    footer_dev_sub: "Solo Indie Game Developer",
-    footer_dev_note: "Har bir kod va dizayn sinchkovlik bilan yaratilgan.",
+    footer_desc: "Mustaqil mobil o'yin va dasturlar muhandisligi studiyasi. Aniqlik va sifat uchun yaratilgan raqamli mahsulotlar.",
+    footer_est: "2025-yil 17-fevralda asos solingan &middot; O'zbekiston",
+    footer_quick_links: "Navigatsiya",
+    footer_play_projects: "Mahsulotlar",
+    footer_all_play: "Google Play do'kon profili",
+    footer_dev_title: "Studiya",
+    footer_dev_lead: "Bosh dasturchi: Alfa",
+    footer_dev_sub: "Mustaqil dasturiy ta'minot studiyasi",
     footer_rights: "Barcha huquqlar himoyalangan.",
-    footer_dev_credit: "Dasturchi: <strong>Alfa</strong> &bull; Asos solingan: <strong>17.02.2025</strong>",
-    modal_about_heading: "Ilova / O'yin Haqida",
-    modal_feat_heading: "Asosiy Xususiyatlar",
+    footer_dev_credit: "Alfa &middot; Est. 17.02.2025",
+    modal_about_heading: "Umumiy ma'lumot",
+    modal_feat_heading: "Asosiy xususiyatlar",
     modal_btn_copy: "Havolani nusxalash",
-    modal_btn_play: "Google Play'da Ochish",
-    toast_copied: "Google Play havolasi nusxalandi!",
+    modal_btn_play: "Google Play'da ochish",
+    toast_copied: "Google Play havolasi nusxalandi",
     toast_lang_switched: "Til o'zbekchaga o'zgartirildi"
   }
 };
@@ -247,39 +239,39 @@ const APP_DATABASE = {
     en: {
       title: "Memory: Brain Training Game",
       category: "Logic Puzzle & Cognitive Training",
-      description: `Boost your brain power and sharpen your focus with Memory: Brain Training Game! Challenge yourself with a high-quality memory puzzle designed to test recall and pattern recognition skills.
+      description: `Memory: Brain Training Game is a focused cognitive exercise designed to test spatial recall and pattern recognition without distractions.
 
-With over 50 unique and progressively challenging levels, this game offers hours of educational entertainment for players of all ages.
+Featuring more than 50 progressively challenging stages, the game builds short-term memory discipline through clean visual structure.
 
 How to Play:
-1. Carefully observe the pattern of highlighted tiles on the grid.
-2. Memorize their exact positions.
-3. Once they disappear, tap the correct tiles to clear the level!`,
+1. Observe the highlighted tile sequence on the grid.
+2. Retain the exact spatial positions.
+3. Reconstruct the pattern once the tiles clear to advance.`,
       features: [
-        "50+ Unique Levels: Test your memory across varied grid sizes and complex patterns.",
-        "Progressive Difficulty: Challenges naturally evolve as your concentration improves.",
-        "Sleek & Serious Design: Clean minimalist visuals with zero unnecessary distractions.",
-        "100% Offline Playable: No internet required — train your recall anytime, anywhere.",
-        "Cognitive Health: A proven and fun method to exercise short-term memory and focus."
+        "50+ Structured Levels: Varied grid dimensions and escalating pattern complexity.",
+        "Progressive Difficulty: Challenges scale smoothly alongside your recall accuracy.",
+        "Restrained Interface: Minimalist layout free from visual clutter.",
+        "100% Offline Operation: Trains memory reliably anywhere without internet access.",
+        "Cognitive Discipline: Engineered to reinforce short-term recall and concentration."
       ]
     },
     uz: {
       title: "Memory: Brain Training Game",
       category: "Mantiqiy Boshqotirma & Aqliy Mashq",
-      description: `Miyangizni charxlang va diqqatingizni oshiring! Memory: Brain Training Game — eslab qolish qobiliyatini va vizual naqshlarni topish mahoratini sinovdan o'tkazuvchi yuqori sifatli intellektual boshqotirma o'yini.
+      description: `Memory: Brain Training Game — chalg'ituvchi unsurlarsiz fazoviy xotira va naqshlarni eslab qolish qobiliyatini rivojlantiruvchi intellektual mashq o'yini.
 
-50 dan ortiq qiziqarli va ortib boruvchi qiyinchilik darajalari bilan ushbu o'yin barcha yoshdagi foydalanuvchilar uchun foydali va intellektual ko'ngilxushlik beradi.
+50 dan ortiq bosqichma-bosqich murakkablashadigan darajalar orqali o'yin qisqa muddatli xotira intizomini toza vizual tuzilma yordamida mustahkamlaydi.
 
 Qanday o'ynaladi:
-1. Katakchalar (grid)dagi plitkalar naqshini diqqat bilan kuzating.
-2. Ularning o'rnini eslab qoling.
-3. Plitkalar yashiringanda, bosqichni yakunlash uchun to'g'ri katakchalarni bosing!`,
+1. To'rdagi belgilangan plitkalar ketma-ketligini diqqat bilan kuzating.
+2. Ularning aniq joylashuvini eslab qoling.
+3. Plitkalar yashirilgandan so'ng naqshni tiklab, keyingi bosqichga o'ting.`,
       features: [
-        "50+ Takrorlanmas Bosqich: Turli xil to'r (grid) o'lchamlaridagi xotira sinovlari.",
-        "Rivojlanuvchi Qiyinchilik: O'yinda o'sganingiz sari boshqotirmalar qiziqroq va murakkabroq bo'ladi.",
-        "Sleek & Jiddiy Dizayn: Keraksiz chalg'itishlarsiz toza va zamonaviy o'yin jarayoni.",
-        "100% Oflayn O'yin: Internet talab qilinmaydi, istalgan joyda mashq qiling.",
-        "Miya Salomatligi: Qisqa muddatli xotira va konsentratsiyani mustahkamlash uchun ideal vosita."
+        "50+ Tizimli Bosqich: Turli to'r o'lchamlari va ortib boruvchi murakkablik.",
+        "Rivojlanuvchi Qiyinchilik: Topshiriqlar sizning aniqligingizga mos ravishda murakkablashadi.",
+        "Vazmin Interfeys: Ortiqcha bezaklardan xoli minimalist dizayn.",
+        "100% Oflayn Ishlash: Internet aloqasisiz istalgan joyda barqaror ishlaydi.",
+        "Aqliy Intizom: Qisqa muddatli xotira va diqqatni mustahkamlash uchun ishlab chiqilgan."
       ]
     }
   },
@@ -294,35 +286,35 @@ Qanday o'ynaladi:
     en: {
       title: "TestMaker.TXT",
       category: "Education & Productivity Utility",
-      description: `The ultimate tool for creating and taking interactive tests directly from plain .TXT files!
+      description: `TestMaker.TXT converts plain .TXT documents into structured, interactive multiple-choice examinations within seconds.
 
-Designed for students, teachers, tutors, and quiz enthusiasts, TestMaker.TXT makes test creation, import, and evaluation fast, effortless, and organized.
+Built for educators, students, tutors, and self-learners, it removes formatting friction and keeps assessment preparation lightweight and organized.
 
-Why Choose TestMaker.TXT?
-Save time and effort: Import prepared TXT files and manage all your questionnaires in one lightweight app. Perfect for exam preparation, quizzes, or classroom assessments!`,
+Why TestMaker.TXT:
+Import prepared .TXT question banks directly on your Android device, complete timed or untimed sessions, and review detailed answer analytics immediately.`,
       features: [
-        "Create Tests from TXT Files: Instantly import formatted text files into interactive tests.",
-        "Real-Time Testing: Take tests and receive immediate score feedback on every question.",
-        "Multiple-Choice Questions: Conveniently manage multiple answer choices and answer keys.",
-        "User-Friendly Interface: Smooth, intuitive, and distraction-free design for students & educators.",
-        "Track Your Progress: Review your results and monitor your learning trajectory over time."
+        "Direct .TXT Import: Parse structured plain-text files into ready-to-run tests.",
+        "Immediate Scoring: Receive real-time accuracy feedback and score breakdowns.",
+        "Multiple-Choice Format: Cleanly organize questions, options, and answer keys.",
+        "Focused Reading Experience: High-legibility interface designed for exam prep.",
+        "Performance Tracking: Review completed sessions to identify knowledge gaps."
       ]
     },
     uz: {
       title: "TestMaker.TXT",
       category: "Ta'lim & Foydali Utilit Dastur",
-      description: `Oddiy .TXT formatdagi matnli fayllardan bir zumda interaktiv testlar yaratish va ularni topshirish uchun eng qulay va samarali ilova!
+      description: `TestMaker.TXT oddiy .TXT matn hujjatlarini bir necha soniya ichida tizimli va interaktiv ko'p tanlovli imtihonlarga aylantiradi.
 
-Talabalar, o'qituvchilar, repetitorlar va viktorina ishqibozlari uchun maxsus ishlab chiqilgan bo'lib, testlarni boshqarish va bilimni baholashni bir necha soniyada oson va qulay qiladi.
+O'qituvchilar, talabalar, repetitorlar va mustaqil o'rganuvchilar uchun yaratilgan ushbu vosita test tayyorlash va bilimni tekshirish jarayonini tartibli va yengil qiladi.
 
-Nega aynan TestMaker.TXT?
-Vaqt va kuchingizni tejang: Tayyor TXT fayllaringizni import qiling va barcha testlaringizni bitta ixcham ilovada boshqaring. Imtihonga tayyorgarlik yoki mashg'ulotlar uchun eng qulay vosita!`,
+Nega TestMaker.TXT:
+Tayyor .TXT savollar bazasini to'g'ridan-to'g'ri Android qurilmangizga import qiling, testlarni yeching va natijalar tahlilini darhol ko'ring.`,
       features: [
-        "TXT Fayllardan Test Yaratish: TXT matnli fayllarni tezkor import qiling va interaktiv testlarga aylantiring.",
-        "Real-Vaqtda Test Yechish: Testlarni topshiring va har bir savol bo'yicha tezkor tahlil oling.",
-        "Ko'p Tanlovli Savollar: Bir nechta javob variantli savollarni qulay boshqarish.",
-        "Foydalanuvchiga Qulay Interfeys: Silliq, sodda va intuitiv zamonaviy dizayn.",
-        "Natijalarni Kuzatib Borish: O'z ko'rsatkichlaringizni tahlil qiling va bilimlaringizni oshiring."
+        "To'g'ridan-to'g'ri .TXT Import: Formatlangan matnli fayllarni bir zumda testga aylantirish.",
+        "Tezkor Baholash: Har bir test yakunida aniq ball va natijalar tahlili.",
+        "Ko'p Tanlovli Format: Savollar, variantlar va to'g'ri javoblarni qulay boshqarish.",
+        "O'qishga Qulay Interfeys: Imtihonga tayyorgarlik uchun yuqori aniqlikdagi dizayn.",
+        "Natijalarni Kuzatish: Yechilgan testlar tahlili orqali bilimlarni baholab borish."
       ]
     }
   }
@@ -340,12 +332,10 @@ function applyLanguage(lang, showNotification = false) {
   document.documentElement.lang = lang;
   localStorage.setItem('alfgamex_lang', lang);
 
-  // Update all [data-i18n] elements
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
     if (dict[key] !== undefined) {
-      // If translation contains HTML tags (e.g. <strong>, <i>), use innerHTML
-      if (dict[key].includes('<')) {
+      if (dict[key].includes('<') || dict[key].includes('&')) {
         el.innerHTML = dict[key];
       } else {
         el.textContent = dict[key];
@@ -353,24 +343,16 @@ function applyLanguage(lang, showNotification = false) {
     }
   });
 
-  // Update document title
   if (dict.doc_title) {
     document.title = dict.doc_title;
   }
 
-  // Update active state in language selector
   document.querySelectorAll('.lang-btn').forEach(btn => {
-    if (btn.getAttribute('data-lang') === lang) {
-      btn.classList.add('active');
-    } else {
-      btn.classList.remove('active');
-    }
+    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
   });
 
-  // Update Theme Button label in current language
   updateThemeButtonLabel();
 
-  // If a modal is currently open, refresh its content in the new language
   if (currentModalAppKey && document.getElementById('appModal').classList.contains('active')) {
     openAppModal(currentModalAppKey, false);
   }
@@ -384,7 +366,6 @@ function initLanguage() {
   const currentLang = getStoredLanguage();
   applyLanguage(currentLang, false);
 
-  // Setup language button clicks
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const selectedLang = btn.getAttribute('data-lang');
@@ -413,12 +394,17 @@ function updateThemeButtonLabel() {
 function applyTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
   localStorage.setItem('alfgamex_theme', theme);
+
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  if (metaTheme) {
+    metaTheme.setAttribute('content', theme === 'dark' ? '#000000' : '#ffffff');
+  }
+
   updateThemeButtonLabel();
 }
 
 function initTheme() {
-  const savedTheme = getStoredTheme();
-  applyTheme(savedTheme);
+  applyTheme(getStoredTheme());
 
   const themeToggle = document.getElementById('themeToggle');
   if (themeToggle) {
@@ -428,9 +414,9 @@ function initTheme() {
       applyTheme(newTheme);
 
       const lang = getStoredLanguage();
-      const msg = newTheme === 'dark' 
-        ? (lang === 'en' ? "Dark theme activated" : "Tungi (Qora) rejim yoqildi")
-        : (lang === 'en' ? "Light theme activated" : "Kunduzgi (Klassik Oq) rejim yoqildi");
+      const msg = newTheme === 'dark'
+        ? (lang === 'en' ? 'Dark mode enabled' : 'Tungi rejim yoqildi')
+        : (lang === 'en' ? 'Light mode enabled' : 'Kunduzgi rejim yoqildi');
       showToast(msg);
     });
   }
@@ -462,17 +448,20 @@ function openAppModal(appKey, setPrimaryScreenshot = true) {
   desc.textContent = localized.description;
   playLink.href = app.playStoreUrl;
 
-  // Set primary screenshot if required
   if (setPrimaryScreenshot) {
     screenshot.src = app.screenshots[0];
     screenshot.alt = `${localized.title} Screenshot`;
 
-    // Build screenshot thumbnails
     thumbnailsContainer.innerHTML = '';
     app.screenshots.forEach((scr, idx) => {
       const btn = document.createElement('button');
+      btn.type = 'button';
       btn.className = `thumb-btn ${idx === 0 ? 'active' : ''}`;
-      btn.innerHTML = `<img src="${scr}" alt="Thumbnail ${idx + 1}">`;
+      btn.setAttribute('aria-label', `Screenshot ${idx + 1}`);
+      const img = document.createElement('img');
+      img.src = scr;
+      img.alt = `Thumbnail ${idx + 1}`;
+      btn.appendChild(img);
       btn.addEventListener('click', () => {
         document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
@@ -482,11 +471,16 @@ function openAppModal(appKey, setPrimaryScreenshot = true) {
     });
   }
 
-  // Populate features list
   featuresList.innerHTML = '';
   localized.features.forEach(feat => {
     const li = document.createElement('li');
-    li.innerHTML = `<i class="fa-solid fa-circle-check"></i> <span>${feat}</span>`;
+    const checkIcon = document.createElement('i');
+    checkIcon.className = 'fa-solid fa-check';
+    checkIcon.setAttribute('aria-hidden', 'true');
+    const textSpan = document.createElement('span');
+    textSpan.textContent = feat;
+    li.appendChild(checkIcon);
+    li.appendChild(textSpan);
     featuresList.appendChild(li);
   });
 
@@ -504,7 +498,6 @@ function closeAppModal() {
   }
 }
 
-// Close modal triggers
 document.addEventListener('click', (e) => {
   const modal = document.getElementById('appModal');
   if (e.target === modal) {
@@ -545,7 +538,8 @@ function fallbackCopy(text, msg) {
   showToast(msg);
 }
 
-// Toast notification helper
+let toastTimer = null;
+
 function showToast(message) {
   const toast = document.getElementById('toastNotification');
   const toastMsg = document.getElementById('toastMsg');
@@ -554,16 +548,28 @@ function showToast(message) {
   toastMsg.textContent = message;
   toast.classList.add('show');
 
-  setTimeout(() => {
+  if (toastTimer) {
+    clearTimeout(toastTimer);
+  }
+  toastTimer = setTimeout(() => {
     toast.classList.remove('show');
-  }, 3200);
+  }, 3000);
 }
 
 // ================= DOM INITIALIZATION =================
 document.addEventListener('DOMContentLoaded', () => {
-  // Initialize language first, then theme
   initLanguage();
   initTheme();
+
+  // Keyboard support for screenshot preview triggers
+  document.querySelectorAll('.app-media-preview').forEach(preview => {
+    preview.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        preview.click();
+      }
+    });
+  });
 
   // Projects filter tabs
   const filterBtns = document.querySelectorAll('.filter-btn');
@@ -578,19 +584,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       projectCards.forEach(card => {
         const category = card.getAttribute('data-category');
-        if (filterValue === 'all' || category === filterValue) {
-          card.style.display = 'flex';
-          setTimeout(() => {
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-          }, 50);
-        } else {
-          card.style.opacity = '0';
-          card.style.transform = 'translateY(20px)';
-          setTimeout(() => {
-            card.style.display = 'none';
-          }, 200);
-        }
+        const visible = filterValue === 'all' || category === filterValue;
+        card.style.display = visible ? 'flex' : 'none';
       });
     });
   });
@@ -600,27 +595,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const navLinks = document.getElementById('navLinks');
 
   if (mobileToggle && navLinks) {
-    mobileToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('mobile-open');
+    const setMenuOpen = (isOpen) => {
+      navLinks.classList.toggle('mobile-open', isOpen);
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
       const icon = mobileToggle.querySelector('i');
-      if (navLinks.classList.contains('mobile-open')) {
-        icon.classList.remove('fa-bars-staggered');
-        icon.classList.add('fa-xmark');
-      } else {
-        icon.classList.remove('fa-xmark');
-        icon.classList.add('fa-bars-staggered');
+      if (icon) {
+        icon.classList.toggle('fa-bars', !isOpen);
+        icon.classList.toggle('fa-xmark', isOpen);
       }
+    };
+
+    mobileToggle.addEventListener('click', () => {
+      setMenuOpen(!navLinks.classList.contains('mobile-open'));
     });
 
     document.querySelectorAll('.nav-link').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('mobile-open');
-        const icon = mobileToggle.querySelector('i');
-        if (icon) {
-          icon.classList.remove('fa-xmark');
-          icon.classList.add('fa-bars-staggered');
-        }
-      });
+      link.addEventListener('click', () => setMenuOpen(false));
     });
   }
 
